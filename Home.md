@@ -1,6 +1,6 @@
 #WinRT-StandardDateFormatPicker Wiki
 
-Simple control based on ComboBoxes to pick date in common in Europe and most of the world format dd-mm-yyyy. Now solution contains whole example app - sorry.
+Simple control based on ComboBoxes to pick date in common in Europe and bigger part of the world format dd-mm-yyyy.
 
 ##Roadmap
 * divide solution to Control and Usage sample +
